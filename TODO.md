@@ -1,0 +1,10 @@
+- [x] Update overall background to dark gradient
+- [x] Change main card background to dark theme
+- [x] Update header section to dark colors
+- [x] Modify form fields for dark theme (inputs, labels, errors)
+- [x] Update password strength indicator and requirements to dark
+- [x] Change submit button and login link to dark styles
+- [x] Update footer and security badges to dark
+- [x] Add dark-themed animations (glowing effects, dark transitions)
+- [x] Enhance existing animations with dark variants
+- [x] Test the component for readability and functionality
