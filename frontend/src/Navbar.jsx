@@ -39,8 +39,8 @@ function Navbar() {
                 key={link.path}
                 to={link.path}
                 className={`px-4 py-1.5 rounded-lg font-medium transition-all duration-200 flex items-center space-x-2 ${isActive(link.path)
-                    ? "bg-gradient-to-r from-blue-500/15 to-purple-500/15 text-blue-300"
-                    : "text-gray-300 hover:text-white hover:bg-white/5"
+                  ? "bg-gradient-to-r from-blue-500/15 to-purple-500/15 text-blue-300"
+                  : "text-gray-300 hover:text-white hover:bg-white/5"
                   }`}
               >
                 <i className={`fas ${link.icon} text-xs`}></i>
@@ -73,8 +73,8 @@ function Navbar() {
               to={link.path}
               onClick={() => setIsMobileMenuOpen(false)}
               className={`block px-3 py-2 rounded-md text-sm font-medium transition-colors duration-200 ${isActive(link.path)
-                  ? "bg-blue-900/30 text-blue-300"
-                  : "text-gray-300 hover:bg-white/5 hover:text-white"
+                ? "bg-blue-900/30 text-blue-300"
+                : "text-gray-300 hover:bg-white/5 hover:text-white"
                 }`}
             >
               <div className="flex items-center space-x-3">
